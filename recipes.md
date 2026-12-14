@@ -5,11 +5,6 @@ permalink: /recipes
 layout: default
 ---
 
-<!--
-sidebar: generic
-product: Generic Product
--->
-
 <link rel='stylesheet' href="styles.css">
 
 # Eventually will remove these links, this will be recpies only
@@ -21,4 +16,4 @@ product: Generic Product
 <a href="/books">My Books</a>
 </p>
 
-{% /tamale_pie page.title %}
+<!--{% /tamale_pie page.title %}-->
