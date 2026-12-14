@@ -16,7 +16,8 @@ layout: default
 <a href="/books">My Books</a>
 </p>
 
-[{{page.title}}]({{page.permalink}})
+
+[{{page.title}}](/tamale_pie)
 
 
 
