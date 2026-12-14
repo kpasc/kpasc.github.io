@@ -1,7 +1,7 @@
 ---
 title: Tamale Pie
 description: Description
-permalink: /tamale
+permalink: /tamale_pie
 layout: default
 ---
 

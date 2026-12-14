@@ -16,4 +16,4 @@ layout: default
 <a href="/books">My Books</a>
 </p>
 
-<!--{% /tamale_pie page.title %}-->
+[page.title]({% /tamale_pie page.description %})
