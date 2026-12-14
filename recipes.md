@@ -17,4 +17,5 @@ layout: default
 </p>
 
 [page.title]({% /tamale_pie tamale_pie.md %})
-[Link to a document]({% link _collection/name-of-document.md %})
+
+<!--[Link to a document]({% link _collection/name-of-document.md %})-->
