@@ -17,7 +17,7 @@ layout: default
 </p>
 
 
-[{{page.title}}]([% link tamale_pie.md %})
+[Tamale Pie](/tamale_pie)
 
 
 
