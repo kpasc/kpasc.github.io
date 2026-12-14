@@ -16,8 +16,11 @@ layout: default
 <a href="/books">My Books</a>
 </p>
 
+{%- for recipe in site.data.recipes %}
+- [{{recipe.title}}]({% link {{recipe.slug}} })
+{%- endfor %}
 
-[{{page.title}}]({% link tamale_pie.md %})
+<!--[{{page.title}}]({% link tamale_pie.md %})-->
 
 
 
