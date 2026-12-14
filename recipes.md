@@ -17,7 +17,7 @@ layout: default
 </p>
 
 
-[Tamale Pie](/tamale_pie)
+[Tamale Pie]([% link tamale_pie.md %})
 
 
 
