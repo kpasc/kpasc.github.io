@@ -16,7 +16,7 @@ layout: default
 <a href="/books">My Books</a>
 </p>
 
-[site.title](/tamale_pie)
-[Antifa](/antifa)
+[page.title](/tamale_pie)
+
 
 
