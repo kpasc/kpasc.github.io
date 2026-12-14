@@ -5,21 +5,8 @@ permalink: /tamale_pie
 layout: default
 ---
 
-<!--
-sidebar: generic
-product: Generic Product
--->
-
 <link rel='stylesheet' href="styles.css">
 
-# TODO
-
-<p class="links_flex_box">
-<a href="/">Home</a>
-<a href="/btfb">BTFB</a>
-<a href="/antifa">ANTIFA</a>
-<a href="/books">My Books</a>
-</p>
 
 <!-- 
 [BTFB](/btfb)
