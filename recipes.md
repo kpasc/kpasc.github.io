@@ -21,4 +21,4 @@ product: Generic Product
 <a href="/books">My Books</a>
 </p>
 
-{% /tamale_pie 2010-07-21-name-of-post %}
+{% /tamale_pie page.title %}
