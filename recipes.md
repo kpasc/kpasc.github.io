@@ -16,6 +16,6 @@ layout: default
 <a href="/books">My Books</a>
 </p>
 
-[page.title]({% /tamale_pie tamale_pie.md %})
+[page.title]({% link tamale_pie.md %})
 
 <!--[Link to a document]({% link _collection/name-of-document.md %})-->
