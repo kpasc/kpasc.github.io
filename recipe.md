@@ -6,7 +6,7 @@ layout: default
 
 <link rel='stylesheet' href="styles.css">
 
-## {{page.extended_title}}
+## so true {{page.extended_title}}
 
 <p class="image_flex_box">
 	<img src="{{page.image_one}}" alt="1" class="uniform-image">
