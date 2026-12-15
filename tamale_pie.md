@@ -7,26 +7,12 @@ layout: default
 
 <link rel='stylesheet' href="styles.css">
 
-
-<!-- 
-[BTFB](/btfb)
-[Antifa](/antifa)
-[Books](/books)
-[recipes](/recipes)
--->
-
 ## Black Bean Tamale Pie with Sweet Potato + Corn (Vegetarian)
-
-<!--
-![tamale pie 1](\images\recipes\tamale_pie_1.jpg)
-![tamale pie 1](\images\recipes\tamale_pie_2.jpg)
--->
 
 <p class="image_flex_box">
 	<img src="\images\recipes\tamale_pie_1.jpg" alt="1" class="uniform-image">
     <img src="\images\recipes\tamale_pie_2.jpg" alt="2" class="uniform-image">
 </p>
-
 
 ### Black Bean and Sweet Potato Base Ingredients:
 
@@ -46,7 +32,6 @@ layout: default
 - 2 tablespoons freshly squeezed lime juice
 - 1 heaping cup grated cheddar cheese
 
-
 ### Cornbread Topping Ingredients:
 
 - ½ cup unsweetened non-dairy milk
@@ -62,12 +47,10 @@ layout: default
 - ½ cup diced red bell peppers
 - 2 tablespoons finely chopped fresh cilantro
 
-
 ### Serving Ingredients:
 - diced avocado
 - salsa
 - sour cream
-
 
 ### Cooking Insructions:
 
