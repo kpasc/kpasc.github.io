@@ -1,6 +1,8 @@
 - title: "Tamale Pie Test"
   permalink: /tamale_pie
   slug: tamale_pie.md
+  variable: kpasc.github.io/books.md
 - title: "test page 2"
   permalink: /books
   slug: books.md
+  variable: kpasc.github.io/books.md
