@@ -1,4 +1,6 @@
 - title: "Tamale Pie Test"
   permalink: /tamale_pie
+  slug: tamale_pie.md
 - title: "test page 2"
   permalink: /books
+  slug: books.md

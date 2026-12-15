@@ -17,7 +17,7 @@ layout: default
 </p>
 
 {%- for recipe in site.data.recipes %}
-- [{{recipe.title}}]({% link {{recipe.permalink}} %})
+- [{{recipe.title}}]({% link {{recipe.slug}} %})
 {%- endfor %}
 
 <!--[{{page.title}}]({% link tamale_pie.md %})-->
