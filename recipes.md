@@ -17,9 +17,10 @@ layout: default
 </p>
 
 {%- for recipe in site.data.my_recipes %}
-- {{recipe.title}} <!--[{{recipe.title}}]({% link {{recipe.slug}} %})-->
+- {{recipe.title}} 
 {%- endfor %}
 
+<!--[{{recipe.title}}]({% link {{recipe.slug}} %})-->
 <!--[{{page.title}}]({% link tamale_pie.md %}) -->
 
 
