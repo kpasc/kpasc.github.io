@@ -20,7 +20,7 @@ layout: default
 - {{recipe.title}} <!--[{{recipe.title}}]({% link {{recipe.slug}} %})-->
 {%- endfor %}
 
-<!--[{{page.title}}]({% link tamale_pie.md %})-->
+<!--[{{page.title}}]({% link tamale_pie.md %}) -->
 
 
 
