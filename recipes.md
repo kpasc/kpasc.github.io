@@ -19,7 +19,7 @@ layout: default
 <!--[{{page.title}}]({% link tamale_pie.md %})  -->
 
 {%- for recipe in site.data.my_recipes %}
-- {{recipe.title}} 
+- [{{recipe.title}}]({% link {{recipe.permalink}} %}) 
 {%- endfor %}
 
 
