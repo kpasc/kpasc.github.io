@@ -16,7 +16,7 @@ layout: default
 <a href="/books">My Books</a>
 </p>
 
-{%- for recipe in site.data.recipes %}
+{%- for recipe in site.data %}
 - [{{recipe.title}}]({% link {{recipe.slug}} %})
 {%- endfor %}
 
