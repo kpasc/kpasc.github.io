@@ -1,4 +1,5 @@
 ---
+title: title
 permalink: /recipe
 layout: default
 ---
