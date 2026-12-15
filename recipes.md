@@ -16,7 +16,6 @@ layout: default
 <a href="/books">My Books</a>
 </p>
 
-<!--[{{recipe.title}}]({% link {{recipe.slug}} %})   -->
 <!--[{{page.title}}]({% link tamale_pie.md %})  -->
 
 {%- for recipe in site.data.my_recipes %}
