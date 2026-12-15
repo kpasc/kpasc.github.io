@@ -1,5 +1,6 @@
 - title: "Tamale Pie"
   permalink: /tamale_pie
+  slug: recipe.md
   description: Description
   layout: default
 
