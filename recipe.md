@@ -1,4 +1,5 @@
 ---
+permalink: /recipe
 layout: default
 ---
 
