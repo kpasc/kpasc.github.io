@@ -6,6 +6,8 @@ layout: default
 
 <link rel='stylesheet' href="styles.css">
 
+{{page.extended_title}}
+
 ## so true {{page.extended_title}}
 
 <p class="image_flex_box">
