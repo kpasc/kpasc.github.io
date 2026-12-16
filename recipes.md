@@ -18,7 +18,7 @@ layout: default
 
 
 {%- for recipe in site.data.my_recipes %}
-- [{{recipe.title}}]({{recipe.permalink}}) 
+- [{{recipe.title}}]({{recipe.slug}}) 
 {%- endfor %}
 
 
