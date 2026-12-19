@@ -14,8 +14,8 @@ ingredients_header_one: Black Bean and Sweet Potato Base Ingredients
 ingredients_header_two: Cornbread Topping Ingredients
 ingredients_header_three: Serving Ingredients
   
-ingredients: [[
-    2 tablespoons extra virgin olive oil,
+ingredients: [
+    [2 tablespoons extra virgin olive oil,
     2 cups diced onion,
     4 medium garlic cloves (minced),
     1 red bell pepper (diced),
@@ -29,8 +29,8 @@ ingredients: [[
     3 heaping cups peeled - cubed sweet potato (½-inch dice- from ~2 medium sweet potatoes),
     2 ¼ cups vegetable broth,
     2 tablespoons freshly squeezed lime juice,
-    1 heaping cup grated cheddar cheese
-],  [½ cup unsweetened non-dairy milk
+    1 heaping cup grated cheddar cheese],  
+    [½ cup unsweetened non-dairy milk
     ½ teaspoon apple cider vinegar
     1 cup cornmeal
     2 tablespoons light spelt or all purpose flour
@@ -41,7 +41,11 @@ ingredients: [[
     2 tablespoons extra virgin olive oil
     ½ cup corn kernels (thawed if frozen)
     ½ cup diced red bell peppers
-    2 tablespoons finely chopped fresh cilantro]]
+    2 tablespoons finely chopped fresh cilantro],
+    [diced avocado,
+    salsa,
+    sour cream]
+    ]
 
 ingredients_two: [
     ½ cup unsweetened non-dairy milk
@@ -59,8 +63,8 @@ ingredients_two: [
   ]
 
 ingredients_three: [
-    diced avocado
-    salsa
+    diced avocado,
+    salsa,
     sour cream
   ]
 
