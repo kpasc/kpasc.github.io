@@ -34,50 +34,24 @@ layout: default
 
 <!--loop through ingredients headers, below them place the ingredients list-->
 {%- for ingredient_header in page.ingredient_headers %}
-<h3>{{ingredient_header}}</h3> 
-{%- for ingredient in page.ingredients %}
-<h3>{{ingredient}}</h3>
+<h3>{{ingredient_header}}:</h3> 
+    <ul>
+    {%- for ingredient in page.ingredients %}
+    <li>{{ingredient}}</li>
+    {%- endfor %}
+    </ul>
 {%- endfor %}
+
+<!--loop through cooking instructions-->
+{%- for ci in page.cooking_instructions %}
+    <ol>
+    <li>{{ingredient}}</li>
+    </ol>
 {%- endfor %}
+
 
 <!--
-### Black Bean and Sweet Potato Base Ingredients:
 
-- 2 tablespoons extra virgin olive oil
-- 2 cups diced onion
-- 4 medium garlic cloves, minced
-- 1 red bell pepper, diced
-- ½ teaspoon fine sea salt
-- Freshly ground black pepper, to taste
-- 1 tablespoon ground cumin
-- 1 teaspoon ground coriander
-- ¼ teaspoon chili flakes
-- 1 cup corn kernels (thawed if frozen)
-- 3 cups cooked black beans (or 2 14-oz cans, drained and rinsed)
-- 3 heaping cups peeled, cubed sweet potato (½-inch dice- from ~2 medium sweet potatoes)
-- 2 ¼ cups vegetable broth
-- 2 tablespoons freshly squeezed lime juice
-- 1 heaping cup grated cheddar cheese
-
-### Cornbread Topping Ingredients:
-
-- ½ cup unsweetened non-dairy milk
-- ½ teaspoon apple cider vinegar
-- 1 cup cornmeal
-- 2 tablespoons light spelt or all purpose flour
-- 1 ½ teaspoons baking powder
-- ½ teaspoon baking soda
-- ½ teaspoon fine sea salt
-- 2 large eggs
-- 2 tablespoons extra virgin olive oil
-- ½ cup corn kernels (thawed if frozen)
-- ½ cup diced red bell peppers
-- 2 tablespoons finely chopped fresh cilantro
-
-### Serving Ingredients:
-- diced avocado
-- salsa
-- sour cream
 
 ### Cooking Insructions:
 
