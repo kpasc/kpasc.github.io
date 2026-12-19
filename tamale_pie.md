@@ -4,17 +4,17 @@ description: Black Bean Tamale Pie with Sweet Potato + Corn (Vegetarian)
 permalink: /tamale_pie
 layout: recipe
 extended_title: Black Bean Tamale Pie with Sweet Potato + Corn (Vegetarian)
-  dietary_tags: Vegetarian
+dietary_tags: Vegetarian
 
-  image_one: \images\recipes\tamale_pie_1.jpg
-  image_two: \images\recipes\tamale_pie_2.jpg
+image_one: \images\recipes\tamale_pie_1.jpg
+image_two: \images\recipes\tamale_pie_2.jpg
 
-  ingredients_headers: [Black Bean and Sweet Potato Base Ingredients,Cornbread Topping Ingredients,Serving Ingredients]
-  ingredients_header_one: Black Bean and Sweet Potato Base Ingredients
-  ingredients_header_two: Cornbread Topping Ingredients
-  ingredients_header_three: Serving Ingredients
+ingredients_headers: [Black Bean and Sweet Potato Base Ingredients,Cornbread Topping Ingredients,Serving Ingredients]
+ingredients_header_one: Black Bean and Sweet Potato Base Ingredients
+ingredients_header_two: Cornbread Topping Ingredients
+ingredients_header_three: Serving Ingredients
   
-  ingredients_one: [
+ingredients_one: [
     2 tablespoons extra virgin olive oil,
     2 cups diced onion,
     4 medium garlic cloves (minced),
@@ -32,7 +32,7 @@ extended_title: Black Bean Tamale Pie with Sweet Potato + Corn (Vegetarian)
     1 heaping cup grated cheddar cheese
   ]
 
-  ingredients_two: [
+ingredients_two: [
     ½ cup unsweetened non-dairy milk
     ½ teaspoon apple cider vinegar
     1 cup cornmeal
@@ -47,15 +47,15 @@ extended_title: Black Bean Tamale Pie with Sweet Potato + Corn (Vegetarian)
     2 tablespoons finely chopped fresh cilantro
   ]
 
-  ingredients_three: [
+ingredients_three: [
     diced avocado
     salsa
     sour cream
   ]
 
-  cooking_instructions_header: Cooking Insructions
+cooking_instructions_header: Cooking Insructions
 
-  cooking_instructions: [
+cooking_instructions: [
     Prepare the base-- Warm the oil in a large skillet over medium heat. (If you use a cast iron skillet or other oven-proof skillet, all the better, as you’ll be able to transfer the skillet right into the oven when you bake the tamale pie.) Once the oil is warm, add the onion, garlic, and a small pinch of salt to the skillet. Cook, stirring occasionally, for five minutes, before adding the red pepper, the ½ teaspoon of salt, freshly ground black pepper to taste, cumin, coriander, and chili flakes. Cook for a couple more minutes , until the peppers to soften.
     Stir in the corn, black beans, and sweet potato, followed by the vegetable broth. Bring to a simmer over medium heat and cook, stirring occasionally, until the sweet potatoes have softened and are fork-tender, about 20 minutes or so.
     Remove from the heat and stir in the lime juice.
