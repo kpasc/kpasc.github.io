@@ -11,3 +11,6 @@
 
 ### {{page.ingredients_one}}
 
+
+{{page.extended_title}}
+
