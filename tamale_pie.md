@@ -11,9 +11,9 @@ image_two: \images\recipes\tamale_pie_2.jpg
 
 ingredient_headers: 
 [
-    Black Bean and Sweet Potato Base Ingredients,
-    Cornbread Topping Ingredients,
-    Serving Ingredients
+    "Black Bean and Sweet Potato Base Ingredients",
+    "Cornbread Topping Ingredients",
+    "Serving Ingredients"
 ]
 
 
