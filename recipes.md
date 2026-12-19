@@ -2,7 +2,7 @@
 title: My Recipes
 description: Place to store my favorite things to make and eat
 permalink: /recipes
-layout: recipe
+layout: default
 ---
 
 <link rel='stylesheet' href="styles.css">
