@@ -14,3 +14,5 @@
 
 {{page.extended_title}}
 
+{{page.data.dietary_tags}}
+
