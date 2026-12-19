@@ -9,8 +9,7 @@ dietary_tags: Vegetarian
 image_one: \images\recipes\tamale_pie_1.jpg
 image_two: \images\recipes\tamale_pie_2.jpg
 
-ingredient_headers: 
-[
+ingredient_headers: [
     "Black Bean and Sweet Potato Base Ingredients",
     "Cornbread Topping Ingredients",
     "Serving Ingredients"
