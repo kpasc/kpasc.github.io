@@ -35,6 +35,9 @@ layout: default
 <!--loop through ingredients headers, below them place the ingredients list-->
 {%- for ingredient_header in page.ingredient_headers %}
 <h3>{{ingredient_header}}</h3> 
+    {%- for ingredient in page.ingredient %}
+    <h3>ingredient</h3>
+    {%- endfor %}
 {%- endfor %}
 
 <!--
