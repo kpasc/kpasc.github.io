@@ -9,12 +9,12 @@ dietary_tags: Vegetarian
 image_one: \images\recipes\tamale_pie_1.jpg
 image_two: \images\recipes\tamale_pie_2.jpg
 
-ingredients_headers: [Black Bean and Sweet Potato Base Ingredients,Cornbread Topping Ingredients,Serving Ingredients]
+ingredient_headers: [Black Bean and Sweet Potato Base Ingredients,Cornbread Topping Ingredients,Serving Ingredients]
 ingredients_header_one: Black Bean and Sweet Potato Base Ingredients
 ingredients_header_two: Cornbread Topping Ingredients
 ingredients_header_three: Serving Ingredients
   
-ingredients_one: [
+ingredients: [[
     2 tablespoons extra virgin olive oil,
     2 cups diced onion,
     4 medium garlic cloves (minced),
@@ -30,7 +30,18 @@ ingredients_one: [
     2 ¼ cups vegetable broth,
     2 tablespoons freshly squeezed lime juice,
     1 heaping cup grated cheddar cheese
-  ]
+],  [½ cup unsweetened non-dairy milk
+    ½ teaspoon apple cider vinegar
+    1 cup cornmeal
+    2 tablespoons light spelt or all purpose flour
+    1 ½ teaspoons baking powder
+    ½ teaspoon baking soda
+    ½ teaspoon fine sea salt
+    2 large eggs
+    2 tablespoons extra virgin olive oil
+    ½ cup corn kernels (thawed if frozen)
+    ½ cup diced red bell peppers
+    2 tablespoons finely chopped fresh cilantro]]
 
 ingredients_two: [
     ½ cup unsweetened non-dairy milk
