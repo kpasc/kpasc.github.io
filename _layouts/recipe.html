@@ -2,27 +2,6 @@
 layout: default
 ---
 
-<!--
-<link rel='stylesheet' href="styles.css">
-
-{{page.extended_title}}
-
-<h1>put a link to go back to all recipes? {{page.extended_title}}</h1> 
-
-<p class="image_flex_box">
-	<img src="{{page.image_one}}" alt="1" class="uniform-image">
-    <img src="{{page.image_two}}" alt="2" class="uniform-image">
-</p>
-
-<h3>{{page.ingredients_one}}</h3>
-
-
-{{page.extended_title}}
-
-{{page.data.dietary_tags}}
--->
-
-
 <link rel='stylesheet' href="styles.css">
 
 <h1>{{page.extended_title}} {{page.dietary_tags}}</h1>
@@ -42,31 +21,13 @@ layout: default
     </ul>
 {%- endfor %}
 
+<!-- loop through ingredients and headers, these list lengths should be the same, we can use counts in this loop-->
+
 <!--loop through cooking instructions-->
+<h3>Cooking Instructions:</h3>
+<ol>
 {%- for cooking_instruction in page.cooking_instructions %}
-    <ol>
+    
     <li>{{cooking_instruction}}</li>
-    </ol>
 {%- endfor %}
-
-
-<!--
-
-
-### Cooking Insructions:
-
-1. Prepare the base: Warm the oil in a large skillet over medium heat. (If you use a cast iron skillet or other oven-proof skillet, all the better, as you’ll be able to transfer the skillet right into the oven when you bake the tamale pie.) Once the oil is warm, add the onion, garlic, and a small pinch of salt to the skillet. Cook, stirring occasionally, for five minutes, before adding the red pepper, the ½ teaspoon of salt, freshly ground black pepper to taste, cumin, coriander, and chili flakes. Cook for a couple more minutes , until the peppers to soften.
-
-2. Stir in the corn, black beans, and sweet potato, followed by the vegetable broth. Bring to a simmer over medium heat and cook, stirring occasionally, until the sweet potatoes have softened and are fork-tender, about 20 minutes or so.
-
-3. Remove from the heat and stir in the lime juice.
-
-4. Preheat the oven to 350 degrees Fahrenheit.
-
-5. Prepare the cornbread topping: Combine the non-dairy milk and apple cider vinegar together in a small dish to ‘curdle.’ In a large bowl, stir together the cornmeal, flour, baking powder and soda, and salt. In a smaller bowl, whisk together the eggs and add the ‘curdled’ milk and oil. Add the wet ingredients to the dry ingredients and whisk to combine. Fold in the corn, red pepper, and cilantro.
-
-6. Assemble the tamale pie: Sprinkle the grated cheddar cheese over the bean and vegetable mixture in the skillet. Pour the cornbread batter over top, using the back of a spoon or a spatula to spread it out into an even layer that covers the entire top of the dish. Alternatively, if not using an ovenproof skillet, transfer the bean and vegetable mixture into a casserole dish, sprinkle with the cheese, and top with the cornbread batter.
-
-7. Transfer into the oven and bake for 30 minutes.
-
--->
+</ol>
