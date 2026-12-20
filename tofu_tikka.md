@@ -1,5 +1,4 @@
 ---
-title: Tofu Tikka Masala
 permalink: /tofu_tikka
 layout: recipe
 extended_title: Tofu Tikka Masala with Rice

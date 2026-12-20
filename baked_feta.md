@@ -1,7 +1,6 @@
 ---
-permalink: /baked_feta
+permalink: /baked_feta_pasta
 layout: recipe
-extended_title: Easy Baked Feta Pasta
 dietary_tags: [(Vegetarian)]
 
 image_one: \images\recipes\baked_feta_pasta_1.jpg
