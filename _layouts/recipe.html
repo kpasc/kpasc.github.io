@@ -20,7 +20,7 @@ layout: default
     {%- endfor %}
     </ul>
 {%- endfor %}-->
-
+{{page.ingredient_headers.size}}
 <!-- loop through ingredients and headers, these list lengths should be the same, we can use counts in this loop-->
 {%- for index in (0..{{page.ingredient_headers.size}}) %}
     <h3>{{page.ingredient_headers[index]}}:</h3>

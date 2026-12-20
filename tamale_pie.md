@@ -15,8 +15,6 @@ ingredient_headers: [
     "Serving Ingredients"
 ]
 
-counter: 0
-ingredients_list: [i_one,i_two,i_three]
 ingredients: [
     [
         2 tablespoons extra virgin olive oil,
@@ -36,17 +34,17 @@ ingredients: [
         1 heaping cup grated cheddar cheese
     ],  
     [
-        ½ cup unsweetened non-dairy milk
-        ½ teaspoon apple cider vinegar
-        1 cup cornmeal
-        2 tablespoons light spelt or all purpose flour
-        1 ½ teaspoons baking powder
-        ½ teaspoon baking soda
-        ½ teaspoon fine sea salt
-        2 large eggs
-        2 tablespoons extra virgin olive oil
-        ½ cup corn kernels (thawed if frozen)
-        ½ cup diced red bell peppers
+        ½ cup unsweetened non-dairy milk,
+        ½ teaspoon apple cider vinegar,
+        1 cup cornmeal,
+        2 tablespoons light spelt or all purpose flour,
+        1 ½ teaspoons baking powder,
+        ½ teaspoon baking soda,
+        ½ teaspoon fine sea salt,
+        2 large eggs,
+        2 tablespoons extra virgin olive oil,
+        ½ cup corn kernels (thawed if frozen),
+        ½ cup diced red bell peppers,
         2 tablespoons finely chopped fresh cilantro
     ],
     [
