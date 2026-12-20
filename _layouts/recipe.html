@@ -21,7 +21,7 @@ layout: default
 
 <!-- define the size of the ingredients list to be used to iterate through-->
 {%assign ingredient_headers_size = page.ingredient_headers.size %}
-{{ingredient_headers_size}}
+<!--{{ingredient_headers_size}}-->
 <!-- loop through ingredients and headers, these list lengths should be the same, we can use counts in this loop-->
  <h2>Ingredients:</h2>
 {%- for index in (0..ingredient_headers_size) %}
@@ -36,7 +36,7 @@ layout: default
 
 <!-- define the size of the instructions list to be used to iterate through-->
 {%assign instruction_headers_size = page.instruction_headers.size %}
-{{instruction_headers_size}}
+<!--{{instruction_headers_size}}-->
 <!--loop through cooking instructions and headers-->
 <h2>Cooking Instructions:</h2>
 {%- for index in (0..instruction_headers_size) %}
