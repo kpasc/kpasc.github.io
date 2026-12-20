@@ -25,7 +25,7 @@ ingredients: [
         ½  teaspoon sweet smoked paprika,
         ½  teaspoon cayenne,
         1 can coconut milk,
-        1 cup tomato passata
+        1 can tomato passata
     ]
 ]
 
