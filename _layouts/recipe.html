@@ -36,7 +36,7 @@ layout: default
 
 <!-- define the size of the instructions list to be used to iterate through-->
 {%assign instruction_headers_size = page.instruction_headers.size | minus: 1%}
-instruction_headers_size
+{{instruction_headers_size}}
 <!--loop through cooking instructions and headers-->
 <h2>Cooking Instructions:</h2>
 {%- for index in (0..instruction_headers_size) %}
