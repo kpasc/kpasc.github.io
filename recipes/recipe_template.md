@@ -1,8 +1,7 @@
 ---
-title: Tofu Tikka Masala
+title: Recipe Title
 permalink: /recipe_template
 layout: recipe
-extended_title: Tofu Tikka Masala with Rice
 dietary_tags: [(Vegan),(Vegetarian)]
 
 image_one: \images\recipes\recipe_name_1.jpg
@@ -14,6 +13,7 @@ ingredient_headers: [Ingredients
 ingredients: [
     [
        "ingredients here",
+       "problem?"
     ]
 ]
 

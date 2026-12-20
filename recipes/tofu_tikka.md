@@ -12,7 +12,7 @@ ingredient_headers: [Ingredients
 
 ingredients: [
     [
-        1 pkg extra firm tofu - cut into ½ inch cubes,
+        1 pkg extra firm tofu - cut into 1/2 inch cubes,
         2 Tablespoons olive oil,
         1 onion - finely diced,
         2 cloves garlic - crushed,
@@ -28,7 +28,7 @@ ingredients: [
     ]
 ]
 
-instructions_headers: Cooking Insructions
+instructions_headers: []
 
 instructions: [
     "Heat the oil in a large non stick skillet over medium low heat and then fry the onions until they have softened.",
