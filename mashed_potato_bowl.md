@@ -12,15 +12,30 @@ ingredient_headers: [Crispy Tofu Nuggets,Mashed Potatoes,Vegetarian Gravy,Bowl V
 
 ingredients: [
     [
-        3 tablespoons olive oil,
-        4 cups cherry or grape tomatoes whole,
-        "6 cloves garlic whole, peeled",
-        a few pinches each or salt and pepper,
-        8 ounces feta cheese (approximately 220 grams),
-        1 teaspoon Italian seasoning,
-        2 cups fresh baby spinach,
-        ½ pound pasta (small shells are our favourite),
-        ½ to 1 cup reserved pasta water,
+        "15 oz (1 block) Extra firm tofu, pressed",
+        "1 Cup Non dairy milk, I used almond milk",
+        "1 Teaspoon Apple cider vinegar",
+        "3/4 Cup All purpose flour",
+        "1/2 Cup Corn starch",
+        "1 Teaspoon Salt",
+        "2 Cups Panko bread crumbs"
+    ],
+    [
+        "2 Pounds (about 4 large or 6 small) Yukon gold potatoes (or sweet potatoes)",
+        "1/4 Cup Vegan butter( I used Earth Balance)",
+        "1/4 Cup Non dairy milk",
+        "Salt and pepper to taste"
+    ],
+    [
+        "2 Tablespoons Vegan butter",
+        "2 Tablespoons All purpose flour",
+        "1 Cup Vegetable broth",
+        "1/2 Teaspoon Poultry Seasoning (sage, thyme, rosemary, nutmeg)",
+        "Salt and Pepper to taste",
+    ],
+    [
+        "Corn",
+        "One Roasted Veggie, (broccoli,brussells sprouts etc.)"
     ]
 ]
 
