@@ -9,32 +9,40 @@ image_two: \images\recipes\mashed_potato_bowl_2.jpg
 
 notes: Potato or Sweet potato both do well. Brussell sprouts preferred as the roasted veggie
 
-ingredient_headers: [Baked Tofu (or pan fried),Thai Basil Tofu (Tofu Pad Krapow)]
+ingredient_headers: [Crispy Tofu Nuggets,Mashed Potatoes,Vegetarian Gravy,Bowl Veggies]
 
 ingredients: [
     [
-        "16 oz High Protein Organic Super Firm Tofu",
-        "1/4 tsp Salt",
-        "1/4 tsp Black Pepper",
-        "2 tbsp Corn Starch"
+        "15 oz (1 block) Extra firm tofu, pressed",
+        "1 Cup Non dairy milk, I used almond milk",
+        "1 Teaspoon Apple cider vinegar",
+        "3/4 Cup All purpose flour",
+        "1/2 Cup Corn starch",
+        "1 Teaspoon Salt",
+        "2 Cups Panko bread crumbs"
     ],
     [
-        "2 tbsp Avocado Oil any choice of cooking oil",
-        "6 cloves Garlic I like to process both garlic and red chili in food processor",
-        "4 Fresh Hot Red Thai Chili (use 6 for more spicy) if using large hot red chili pepper then use 2 for spicy, 1 for less spicy",
-        "1/3 cup Finely Chopped Red Onions or Shallots",
-        "1 1/2 cup Fresh Thai Basil",
-        "2 tbsp Light Soy Sauce",
-        "1 tbsp Dark Soy Sauce",
-        "2 tbsp Vegetarian Oyster Sauce",
-        "1 tbsp Organic Raw Cane Sugar or palm sugar",
-        "2 tbsp Water"
+        "2 Pounds (about 4 large or 6 small) Yukon gold potatoes",
+        "1/4 Cup butter",
+        "1/4 Cup Non dairy milk",
+        "Salt and pepper to taste"
+    ],
+    [
+        "2 Tablespoons butter",
+        "2 Tablespoons All purpose flour",
+        "1 Cup Vegetable broth",
+        "1/2 Teaspoon Poultry Seasoning (sage, thyme, rosemary, nutmeg)",
+        "Salt and Pepper to taste",
+    ],
+    [
+        "Corn",
+        "One Roasted Veggie, (broccoli,brussells sprouts etc.)"
     ]
 ]
 
-instruction_headers: []
+cooking_instructions_header: Cooking Insructions
 
-instructions: [
+cooking_instructions: [
     "Preheat the oven to 375 degrees. Start the crispy tofu first.",
 
     "Take your pressed tofu and cut the block into cubes. Sprinkle with a few pinches of salt and set aside.",
