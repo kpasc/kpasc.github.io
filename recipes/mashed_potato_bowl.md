@@ -7,7 +7,7 @@ dietary_tags: [(Vegetarian)]
 image_one: \images\recipes\mashed_potato_bowl_1.jpg
 image_two: \images\recipes\mashed_potato_bowl_2.jpg
 
-notes: Potato or Sweet potato both do well. Brussell sprouts preferred as the roasted veggie
+notes: [Potato or Sweet potato both do well. Brussell sprouts preferred as the roasted veggie]
 
 ingredient_headers: [Crispy Tofu Nuggets,Mashed Potatoes,Vegetarian Gravy,Bowl Veggies]
 

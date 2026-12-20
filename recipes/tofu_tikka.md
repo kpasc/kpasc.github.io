@@ -7,8 +7,9 @@ dietary_tags: [(Vegan),(Vegetarian)]
 image_one: \images\recipes\tofu_tikka_1.jpg
 image_two: \images\recipes\tofu_tikka_2.jpg
 
-ingredient_headers: [Ingredients
-]
+notes: []
+
+ingredient_headers: []
 
 ingredients: [
     [

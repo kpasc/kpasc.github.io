@@ -9,8 +9,7 @@ image_two: \images\recipes\baked_feta_pasta_2.jpg
 
 notes: "Shout out Chod for this one."
 
-ingredient_headers: [Ingredients
-]
+ingredient_headers: []
 
 ingredients: [
     [

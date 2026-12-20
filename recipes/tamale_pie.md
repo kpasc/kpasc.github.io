@@ -7,7 +7,7 @@ dietary_tags: [(Vegetarian)]
 image_one: \images\recipes\tamale_pie_1.jpg
 image_two: \images\recipes\tamale_pie_2.jpg
 
-notes: "I tend to make 1.5x the ingredients on the cornbread topping."
+notes: ["I tend to make 1.5x the ingredients on the cornbread topping."]
 
 ingredient_headers: [
     "Black Bean and Sweet Potato Base Ingredients",
@@ -21,30 +21,30 @@ ingredients: [
         2 cups diced onion,
         4 medium garlic cloves (minced),
         1 red bell pepper (diced),
-        ½ teaspoon fine sea salt,
+        1/2 teaspoon fine sea salt,
         Freshly ground black pepper (to taste),
         1 tablespoon ground cumin,
         1 teaspoon ground coriander,
-        ¼ teaspoon chili flakes,
+        1/4 teaspoon chili flakes,
         1 cup corn kernels (thawed if frozen),
         3 cups cooked black beans (or 2 14-oz cans - drained and rinsed),
         3 heaping cups peeled - cubed sweet potato (½-inch dice- from ~2 medium sweet potatoes),
-        2 ¼ cups vegetable broth,
+        2 1/4 cups vegetable broth,
         2 tablespoons freshly squeezed lime juice,
         1 heaping cup grated cheddar cheese
     ],  
     [
-        ½ cup unsweetened non-dairy milk,
-        ½ teaspoon apple cider vinegar,
+        1/2 cup unsweetened non-dairy milk,
+        1/2 teaspoon apple cider vinegar,
         1 cup cornmeal,
         2 tablespoons light spelt or all purpose flour,
-        1 ½ teaspoons baking powder,
-        ½ teaspoon baking soda,
-        ½ teaspoon fine sea salt,
+        1 1/2 teaspoons baking powder,
+        1/2 teaspoon baking soda,
+        1/2 teaspoon fine sea salt,
         2 large eggs,
         2 tablespoons extra virgin olive oil,
-        ½ cup corn kernels (thawed if frozen),
-        ½ cup diced red bell peppers,
+        1/2 cup corn kernels (thawed if frozen),
+        1/2 cup diced red bell peppers,
         2 tablespoons finely chopped fresh cilantro
     ],
     [
