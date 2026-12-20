@@ -32,29 +32,30 @@ ingredients: [
     ]
 ]
 
-instruction_headers: []
+instruction_headers: [Bake Tofu (or pan fry),Thai Basil Tofu (Tofu Pad Krapow)]
 
 instructions: [
-    "Preheat the oven to 375 degrees. Start the crispy tofu first.",
+    [
+        "Remove any water from tofu and pat dry it. Crumble it in small pieces, do not mush it.",
 
-    "Take your pressed tofu and cut the block into cubes. Sprinkle with a few pinches of salt and set aside.",
+        "Coat crumbled tofu with 1/4 tsp salt, 1/4 tsp black pepper powder and 2 tbsp of corn starch. If baking, lay it flat on a greased baking pan and spray oil on top.",
 
-    "Now, in a small bowl, combine the non dairy milk and apple cider vinegar. Whisk and set aside.",
-    
-    "Then, in a medium sized mixing bowl, combine the flour, corn starch, and salt. Then, whisk the milk and vinegar mixture into the dry ingredients. Whisk until fully combined. In a separate bowl, add the panko.",
+        "Bake it on 425 F for 25 min. Toss tofu couple of times during baking step so that it is baked evenly from everywhere. Once done, keep it aside.",
 
-    "Next, dip each tofu cube into the wet batter, then roll in the panko to fully coat. Then place the coated tofu on a baking sheet sprayed with non stick spray. Repeat with all the tofu.",
-    
-    "Spray the tops of the tofu with more non stick spray and bake for 20-25 minutes, flipping after about 10 minutes. Bake until crispy and light brown",
+        "If pan frying, cook tofu crumbles in a greased pan until all the moisture is gone and tofu starts to firm up with deeper color. Once done, keep it aside."
+    ],
+    [
+        "Once tofu is baked/cooked, heat up 2 tbsp of oil in wok.",
 
-    "While the tofu is baking, make the mashed potatoes. Peel the potatoes if you want(I like to leave the skins on), chop into small cubes. Add the potato cubes to a pot of water. Then turn the heat on high and bring to a boil. Boil, reducing heat as needed until the potatoes are tender and smash easily. About 15-20 minutes. ",
+        "Once hot, add in chopped thai red chili and garlic along with finely chopped red onions/shallots. Saute on medium heat for a minute or more, until raw smell of garlic is gone. DO NOT BURN IT.",
 
-    "Once the potatoes are done, drain them. Return to the pot, smash them with a potato smasher, a ricer or in a mixer. Then add the butter, non dairy milk and a few pinches of salt and pepper, then whip it all together to make them nice and creamy. Taste and adjust seasoning( you can always add a splash more milk or butter if needed). Set aside.",
+        "Once sauteed, add in baked tofu, mix well and cook for a minute or two on medium heat.",
 
-    "Next make the gravy. In a medium sized skillet, melt the butter, then whisk the flour in to form a paste, also called a roux. Then add the veggie broth, whisk to fully dissolve the roux into the veggie broth. Make sure there are no lumps.",
+        "Mix all the sauces mentioned above in a separate bowl, pour it over tofu in the wok. Take 2 tbsp of water in the same bowl you mixed sauces in to wash off remaining sauces and add it to the wok. Mix really well.",
 
-    "Bring to a simmer, whisking for a few minutes until it thickens. Then whisk in the poultry seasoning and a pinch of salt and pepper. Taste and adjust seasoning. Remove from heat.",
-
-    "Once everything is done, scoop some mashed potatoes into a bowl, top with crispy tofu, corn, veggies and drizzle gravy over the top. Serve immediately!"
+        "Once sauce is mixed, cook for a minute on medium heat. Then add in chopped thai basil (or add in whole if you like). Mix well and cook for a minute or two until the basil is wilted.",
+        
+        "Simply serve it over plain steamed rice, top it with fried egg if prefer and enjoy while its hot!"
+    ]
   ]
   ---
