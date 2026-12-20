@@ -7,6 +7,8 @@ dietary_tags: [(Vegetarian)]
 image_one: \images\recipes\baked_feta_pasta_1.jpg
 image_two: \images\recipes\baked_feta_pasta_2.jpg
 
+notes: "Shout out Chod for this one."
+
 ingredient_headers: [Ingredients
 ]
 

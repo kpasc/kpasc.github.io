@@ -7,6 +7,8 @@ dietary_tags: [(Vegetarian)]
 image_one: \images\recipes\mashed_potato_bowl_1.jpg
 image_two: \images\recipes\mashed_potato_bowl_2.jpg
 
+notes: Potato or Sweet potato both do well. Brussell sprouts preferred as the roasted veggie
+
 ingredient_headers: [Crispy Tofu Nuggets,Mashed Potatoes,Vegetarian Gravy,Bowl Veggies]
 
 ingredients: [
@@ -20,8 +22,8 @@ ingredients: [
         "2 Cups Panko bread crumbs"
     ],
     [
-        "2 Pounds (about 4 large or 6 small) Yukon gold potatoes (or sweet potatoes)",
-        "1/4 Cup butter( I used Earth Balance)",
+        "2 Pounds (about 4 large or 6 small) Yukon gold potatoes",
+        "1/4 Cup butter",
         "1/4 Cup Non dairy milk",
         "Salt and pepper to taste"
     ],
