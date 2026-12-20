@@ -13,16 +13,17 @@ layout: default
 </p>
 
 <!-- print some notes specific to this recipe-->
-<h3>Notes:</h3>
 <p>
+<h3>Notes:</h3>
 {{page.notes}}
 </p>
 
 <!-- define the size of the ingredients list to be used to iterate through-->
-{%assign ingredients_size = page.ingredient_headers.size | minus: 1%}
+{%assign ingredient_header_size = page.ingredient_headers.size | minus: 1%}
 
 <!-- loop through ingredients and headers, these list lengths should be the same, we can use counts in this loop-->
-{%- for index in (0..ingredients_size) %}
+ <h2>Ingredients</h2>
+{%- for index in (0..ingredients_header_size) %}
     <h3>{{page.ingredient_headers[index]}}:</h3>
 
     <ul>
@@ -32,10 +33,30 @@ layout: default
     </ul>
 {%- endfor %}
  
-<!--loop through cooking instructions-->
+<!--loop through cooking instructions and headers-->
+<h2>Cooking Instructions</h2>
+
+<!-- define the size of the instructions list to be used to iterate through-->
+{%assign instruction_headers_array_size = page.instruction_headers.size | minus: 1%}
+{%- for index in (0..instructions_headers_array_size) %}
+    <h3>{{page.insruction_headers[index]}}:</h3>
+
+    <ol>
+    {%- for instruction in page.instructions %}
+        <li>{{instruction}}<br><br></li>
+    {%- endfor %}
+</ol>
+{%- endfor %}
+
+
+
+<!--
 <h3>{{page.cooking_instructions_header}}</h3>
 <ol>
 {%- for cooking_instruction in page.cooking_instructions %}
     <li>{{cooking_instruction}}<br><br></li>
 {%- endfor %}
 </ol>
+-->
+
+
