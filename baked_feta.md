@@ -1,8 +1,7 @@
 ---
-title: Tofu Tikka Masala
-permalink: /tofu_tikka
+permalink: /baked_feta
 layout: recipe
-extended_title: Tofu Tikka Masala with Rice
+extended_title: Easy Baked Feta Pasta
 dietary_tags: [(Vegetarian)]
 
 image_one: \images\recipes\baked_feta_pasta_1.jpg
