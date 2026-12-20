@@ -70,5 +70,5 @@ instructions: [
     "Assemble the tamale pie-- Sprinkle the grated cheddar cheese over the bean and vegetable mixture in the skillet. Pour the cornbread batter over top',' using the back of a spoon or a spatula to spread it out into an even layer that covers the entire top of the dish. Alternatively, if not using an ovenproof skillet, transfer the bean and vegetable mixture into a casserole dish, sprinkle with the cheese, and top with the cornbread batter.",
 
     "Transfer into the oven and bake for 30 minutes."
-  ]
+]
 ---

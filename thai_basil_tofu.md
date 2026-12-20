@@ -46,5 +46,5 @@ instructions: [
         "six",
         "seven"
     ]
-  ]
+]
   ---

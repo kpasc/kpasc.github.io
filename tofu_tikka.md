@@ -43,5 +43,5 @@ instructions: [
     "Bring the pan to a boil, then reduce it to low and allow the curry to simmer for another 10 minutes or so for the flavours to blend.",
 
     "Serve over basmati rice."
-  ]
+]
 ---

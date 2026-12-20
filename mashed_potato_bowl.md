@@ -64,5 +64,5 @@ instructions: [
     "Bring to a simmer, whisking for a few minutes until it thickens. Then whisk in the poultry seasoning and a pinch of salt and pepper. Taste and adjust seasoning. Remove from heat.",
 
     "Once everything is done, scoop some mashed potatoes into a bowl, top with crispy tofu, corn, veggies and drizzle gravy over the top. Serve immediately!"
-  ]
+]
 ---
