@@ -6,6 +6,7 @@ layout: default
 
 <h1>{{page.extended_title}} {{page.dietary_tags}}</h1>
 
+<!-- render the images for this recipe-->
 <p class="image_flex_box">
 	<img src={{page.image_one}} alt="1" class="uniform-image">
     <img src={{page.image_two}} alt="2" class="uniform-image">
@@ -13,6 +14,7 @@ layout: default
 
 <!-- define the size of the ingredients list to be used to iterate through-->
 {%assign ingredients_size = page.ingredient_headers.size | minus: 1%}
+
 <!-- loop through ingredients and headers, these list lengths should be the same, we can use counts in this loop-->
 {%- for index in (0..ingredients_size) %}
     <h3>{{page.ingredient_headers[index]}}:</h3>
@@ -24,31 +26,10 @@ layout: default
     </ul>
 {%- endfor %}
  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!--loop through cooking instructions-->
-<h3>Cooking Instructions:</h3>
+<h3>{{page.cooking_instructions_header}}</h3>
 <ol>
 {%- for cooking_instruction in page.cooking_instructions %}
-    <li>{{cooking_instruction}}
-
-    </li>
-
+    <li>{{cooking_instruction}}<br></li>
 {%- endfor %}
 </ol>
