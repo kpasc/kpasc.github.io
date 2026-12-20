@@ -8,10 +8,7 @@ dietary_tags: [(Vegan),(Vegetarian)]
 image_one: \images\recipes\tofu_tikka_1.jpg
 image_two: \images\recipes\tofu_tikka_2.jpg
 
-ingredient_headers: [
-    "Black Bean and Sweet Potato Base Ingredients",
-    "Cornbread Topping Ingredients",
-    "Serving Ingredients"
+ingredient_headers: [Ingredients
 ]
 
 ingredients: [
@@ -42,7 +39,7 @@ cooking_instructions: [
     "Add the tomato puree and salt and mix everything together well. Allow the sauce to cook for 10-15 minutes or until the tomato sauce reduces and thickens into a bit of a paste.",
 
     "Stir in the coconut milk and add the tofu.",
-    
+
     "Bring the pan to a boil, then reduce it to low and allow the curry to simmer for another 10 minutes or so for the flavours to blend.",
 
     "Serve over basmati rice."
