@@ -2,7 +2,7 @@
 title: Thai Basil Tofu
 permalink: /thai_basil_tofu
 layout: recipe
-dietary_tags: [(Vegetarian)]
+dietary_tags: [(Vegan),(Vegetarian)]
 
 image_one: \images\recipes\thai_basil_tofu_1.jpg
 image_two: \images\recipes\thai_basil_tofu_2.jpg
