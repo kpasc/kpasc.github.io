@@ -1,8 +1,7 @@
 ---
-title: Tofu Tikka Masala
+title: Tofu Tikka Masala with Rice
 permalink: /tofu_tikka
 layout: recipe
-extended_title: Tofu Tikka Masala with Rice
 dietary_tags: [(Vegan),(Vegetarian)]
 
 image_one: \images\recipes\tofu_tikka_1.jpg
@@ -20,18 +19,18 @@ ingredients: [
         2 teaspoon fresh ginger,
         1.5 teaspoon garam masala,
         1 teaspoon cumin,
-        ½  teaspoon turmeric powder,
-        ½  teaspoon ground coriander,
-        ½  teaspoon sweet smoked paprika,
-        ½  teaspoon cayenne,
+        .5  teaspoon turmeric powder,
+        .5  teaspoon ground coriander,
+        .5  teaspoon sweet smoked paprika,
+        .5  teaspoon cayenne,
         1 can coconut milk,
         1 can tomato passata
     ]
 ]
 
-cooking_instructions_header: Cooking Insructions
+instructions_headers: Cooking Insructions
 
-cooking_instructions: [
+instructions: [
     "Heat the oil in a large non stick skillet over medium low heat and then fry the onions until they have softened.",
 
     "Add the garlic and ginger, then saute for a minute before adding the garam masala, cumin, turmeric, coriander powder, sweet paprika and cayenne. Stir to coat the onions and let the spices cook for a minute or two.",

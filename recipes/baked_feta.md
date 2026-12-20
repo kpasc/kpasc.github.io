@@ -26,9 +26,9 @@ ingredients: [
     ]
 ]
 
-cooking_instructions_header: Cooking Insructions
+instruction_headers: []
 
-cooking_instructions: [
+instructions: [
     "Preheat your oven to 400 degrees Fahrenheit.",
 
     "Add the olive oil to a 9-inch by 13-inch (or similar size) baking dish, along with the cherry tomatoes, garlic, salt and pepper.",

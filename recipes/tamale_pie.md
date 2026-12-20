@@ -54,9 +54,9 @@ ingredients: [
     ]
 ]
 
-cooking_instructions_header: Cooking Insructions
+instruction_headers: []
 
-cooking_instructions: [
+instructions: [
     "Prepare the base -- Warm the oil in a large skillet over medium heat. (If you use a cast iron skillet or other oven-proof skillet, all the better, as you’ll be able to transfer the skillet right into the oven when you bake the tamale pie.) Once the oil is warm, add the onion, garlic, and a small pinch of salt to the skillet. Cook, stirring occasionally, for five minutes, before adding the red pepper, the ½ teaspoon of salt, freshly ground black pepper to taste, cumin, coriander, and chili flakes. Cook for a couple more minutes , until the peppers to soften.",
 
     "Stir in the corn, black beans, and sweet potato, followed by the vegetable broth. Bring to a simmer over medium heat and cook, stirring occasionally, until the sweet potatoes have softened and are fork-tender, about 20 minutes or so.",

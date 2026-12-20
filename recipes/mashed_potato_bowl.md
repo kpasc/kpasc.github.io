@@ -40,9 +40,9 @@ ingredients: [
     ]
 ]
 
-cooking_instructions_header: Cooking Insructions
+instruction_headers: []
 
-cooking_instructions: [
+instructions: [
     "Preheat the oven to 375 degrees. Start the crispy tofu first.",
 
     "Take your pressed tofu and cut the block into cubes. Sprinkle with a few pinches of salt and set aside.",
