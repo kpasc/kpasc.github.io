@@ -7,8 +7,7 @@ dietary_tags: [(Vegetarian)]
 image_one: \images\recipes\mashed_potato_bowl_1.jpg
 image_two: \images\recipes\mashed_potato_bowl_2.jpg
 
-ingredient_headers: [Crispy Tofu Nuggets,Mashed Potatoes,Vegetarian Gravy,Bowl Veggies
-]
+ingredient_headers: [Crispy Tofu Nuggets,Mashed Potatoes,Vegetarian Gravy,Bowl Veggies]
 
 ingredients: [
     [
