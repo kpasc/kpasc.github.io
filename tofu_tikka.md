@@ -20,10 +20,10 @@ ingredients: [
         2 teaspoon fresh ginger,
         1.5 teaspoon garam masala,
         1 teaspoon cumin,
-        1⁄2 teaspoon turmeric powder,
-        1⁄2 teaspoon ground coriander,
-        1⁄2 teaspoon sweet smoked paprika,
-        1⁄2 teaspoon cayenne,
+        ½  teaspoon turmeric powder,
+        ½  teaspoon ground coriander,
+        ½  teaspoon sweet smoked paprika,
+        ½  teaspoon cayenne,
         1 can coconut milk,
         1 cup tomato passata
     ]
