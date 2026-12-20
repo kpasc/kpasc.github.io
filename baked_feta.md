@@ -1,4 +1,5 @@
 ---
+title: Easy Baked Feta Pasta
 permalink: /baked_feta_pasta
 layout: recipe
 dietary_tags: [(Vegetarian)]

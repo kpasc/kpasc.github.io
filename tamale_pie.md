@@ -1,4 +1,5 @@
 ---
+title: "Black Bean Tamale Pie with Sweet Potato + Corn"
 permalink: /tamale_pie
 layout: recipe
 dietary_tags: [(Vegetarian)]
