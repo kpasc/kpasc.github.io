@@ -1,6 +1,6 @@
 ---
 title: Thai Basil Tofu
-permalink: /thai_basil
+permalink: /thai_basil_tofu
 layout: recipe
 dietary_tags: [(Vegan),(Vegetarian)]
 
