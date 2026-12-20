@@ -39,7 +39,6 @@ instructions: [
         "Remove any water from tofu and pat dry it. Crumble it in small pieces, do not mush it.",
         "Coat crumbled tofu with 1/4 tsp salt, 1/4 tsp black pepper powder and 2 tbsp of corn starch. If baking, lay it flat on a greased baking pan and spray oil on top.",
         "Bake it on 425 F for 25 min. Toss tofu couple of times during baking step so that it is baked evenly from everywhere. Once done, keep it aside",
-
         "If pan frying, cook tofu crumbles in a greased pan until all the moisture is gone and tofu starts to firm up with deeper color. Once done, keep it aside."
     ],
     [
