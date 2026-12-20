@@ -21,12 +21,12 @@ ingredients: [
     ],
     [
         "2 Pounds (about 4 large or 6 small) Yukon gold potatoes (or sweet potatoes)",
-        "1/4 Cup Vegan butter( I used Earth Balance)",
+        "1/4 Cup butter( I used Earth Balance)",
         "1/4 Cup Non dairy milk",
         "Salt and pepper to taste"
     ],
     [
-        "2 Tablespoons Vegan butter",
+        "2 Tablespoons butter",
         "2 Tablespoons All purpose flour",
         "1 Cup Vegetable broth",
         "1/2 Teaspoon Poultry Seasoning (sage, thyme, rosemary, nutmeg)",
@@ -55,9 +55,9 @@ cooking_instructions: [
 
     "While the tofu is baking, make the mashed potatoes. Peel the potatoes if you want(I like to leave the skins on), chop into small cubes. Add the potato cubes to a pot of water. Then turn the heat on high and bring to a boil. Boil, reducing heat as needed until the potatoes are tender and smash easily. About 15-20 minutes. ",
 
-    "Once the potatoes are done, drain them. Return to the pot, smash them with a potato smasher, a ricer or in a mixer. Then add the vegan butter, non dairy milk and a few pinches of salt and pepper, then whip it all together to make them nice and creamy. Taste and adjust seasoning( you can always add a splash more milk or butter if needed). Set aside.",
+    "Once the potatoes are done, drain them. Return to the pot, smash them with a potato smasher, a ricer or in a mixer. Then add the butter, non dairy milk and a few pinches of salt and pepper, then whip it all together to make them nice and creamy. Taste and adjust seasoning( you can always add a splash more milk or butter if needed). Set aside.",
 
-    "Next make the gravy. In a medium sized skillet, melt the vegan butter, then whisk the flour in to form a paste, also called a roux. Then add the veggie broth, whisk to fully dissolve the roux into the veggie broth. Make sure there are no lumps.",
+    "Next make the gravy. In a medium sized skillet, melt the butter, then whisk the flour in to form a paste, also called a roux. Then add the veggie broth, whisk to fully dissolve the roux into the veggie broth. Make sure there are no lumps.",
 
     "Bring to a simmer, whisking for a few minutes until it thickens. Then whisk in the poultry seasoning and a pinch of salt and pepper. Taste and adjust seasoning. Remove from heat.",
 
