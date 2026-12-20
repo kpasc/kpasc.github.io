@@ -15,7 +15,7 @@ ingredient_headers: [
     "Serving Ingredients"
 ]
 
-
+counter: 0
 ingredients_list: [i_one,i_two,i_three]
 ingredients: [
     [

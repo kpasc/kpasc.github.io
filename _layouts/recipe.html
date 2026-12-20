@@ -11,7 +11,7 @@ layout: default
     <img src={{page.image_two}} alt="2" class="uniform-image">
 </p>
 
-<!--loop through ingredients headers, below them place the ingredients list-->
+<!--loop through ingredients headers, below them place the ingredients list
 {%- for ingredient_header in page.ingredient_headers %}
 <h3>{{ingredient_header}}:</h3> 
     <ul>
@@ -19,16 +19,37 @@ layout: default
     <li>{{ingredient}}</li>
     {%- endfor %}
     </ul>
-{%- endfor %}
+{%- endfor %}-->
 
 <!-- loop through ingredients and headers, these list lengths should be the same, we can use counts in this loop-->
+{%- for i in (0..{{page.ingredient_headers | size}}) %}
+<h3>{{ingredient_header[i]}}</h3>
+{%- endfor %}
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <!--loop through cooking instructions-->
 <h3>Cooking Instructions:</h3>
 <ol>
 {%- for cooking_instruction in page.cooking_instructions %}
     <li>{{cooking_instruction}}
-        
+
     </li>
 
 {%- endfor %}
