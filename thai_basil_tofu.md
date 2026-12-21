@@ -7,7 +7,7 @@ dietary_tags: [(Vegan),(Vegetarian)]
 image_one: \images\recipes\thai_basil_tofu_1.jpg
 image_two: \images\recipes\thai_basil_tofu_2.jpg
 
-notes: [broken currently]
+notes: []
 
 ingredient_headers: ["Baked Tofu (or pan fried)","Thai Basil Tofu (Tofu Pad Krapow)"]
 
