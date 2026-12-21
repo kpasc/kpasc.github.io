@@ -21,7 +21,9 @@ ingredients: [
 instructions_headers: []
 
 instructions: [
+    [
     "Serve over basmati rice.",
     "Enjoy"
+    ]
 ]
 ---

@@ -32,6 +32,7 @@ ingredients: [
 instructions_headers: []
 
 instructions: [
+    [
     "Heat the oil in a large non stick skillet over medium low heat and then fry the onions until they have softened.",
 
     "Add the garlic and ginger, then saute for a minute before adding the garam masala, cumin, turmeric, coriander powder, sweet paprika and cayenne. Stir to coat the onions and let the spices cook for a minute or two.",
@@ -43,5 +44,6 @@ instructions: [
     "Bring the pan to a boil, then reduce it to low and allow the curry to simmer for another 10 minutes or so for the flavours to blend.",
 
     "Serve over basmati rice."
+    ]
 ]
 ---

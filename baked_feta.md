@@ -28,6 +28,7 @@ ingredients: [
 instruction_headers: []
 
 instructions: [
+    [
     "Preheat your oven to 400 degrees Fahrenheit.",
 
     "Add the olive oil to a 9-inch by 13-inch (or similar size) baking dish, along with the cherry tomatoes, garlic, salt and pepper.",
@@ -39,5 +40,6 @@ instructions: [
     "Drain the pasta, reserving about 1 cup of the pasta water.",
 
     "When the feta and tomatoes are finished baking, break up the cheese and tomatoes with a spoon, making a creamy sauce. Add the hot pasta to the baking dish along with the fresh spinach. Add about 1/2 cup of the pasta water and toss everything together well."
+    ]
 ]
 ---
