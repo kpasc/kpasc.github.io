@@ -4,8 +4,8 @@ permalink: /pumpkin_muffins
 layout: recipe
 dietary_tags: [(Vegan),(Vegetarian)]
 
-image_one: \images\recipes\recipe_name_1.jpg
-image_two: \images\recipes\recipe_name_2.jpg
+image_one: \images\recipes\pumpkin_muffins_1.jpg
+image_two: \images\recipes\pumpkin_muffins_2.jpg
 
 notes: []
 
