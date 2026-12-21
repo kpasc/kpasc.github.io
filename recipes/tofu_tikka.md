@@ -29,7 +29,7 @@ ingredients: [
     ]
 ]
 
-instructions_headers: []
+instruction_headers: []
 
 instructions: [
     [

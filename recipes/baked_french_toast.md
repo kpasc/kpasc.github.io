@@ -32,7 +32,7 @@ ingredients: [
     ]
 ]
 
-instructions_headers: [Night before,Next morning]
+instruction_headers: [Night before,Next morning]
 
 instructions: [
     [
