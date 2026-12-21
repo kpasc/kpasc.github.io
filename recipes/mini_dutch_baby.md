@@ -9,7 +9,7 @@ image_two: \images\recipes\mini_dutch_baby_2.jpg
 
 notes: []
 
-ingredient_headers: [Pancake Batter,Warm Blueberry Sauce]
+ingredient_headers: [Pancake Batter,Warm Blueberry Sauce,For the Pan,For Garnish]
 
 ingredients: [
     [
