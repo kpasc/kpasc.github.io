@@ -12,7 +12,7 @@ layout: default
     <img src={{page.image_two}} alt="2" class="uniform-image">
 </p>
 
-<!-- todo if notes is empty don't print notes-->
+<!-- TODO if notes is empty don't print notes-->
 <!-- print some notes specific to this recipe-->
 <p>
 <h3>Notes:</h3>
@@ -21,7 +21,7 @@ layout: default
 
 <!-- define the size of the ingredients list to be used to iterate through-->
 {%assign ingredient_headers_size = page.ingredient_headers.size %}
-<!--{{ingredient_headers_size}}-->
+
 <!-- loop through ingredients and headers, these list lengths should be the same, we can use counts in this loop-->
  <h2>Ingredients:</h2>
 {%- for index in (0..ingredient_headers_size) %}
@@ -36,11 +36,11 @@ layout: default
 
 <!-- define the size of the instructions list to be used to iterate through-->
 {%assign instruction_headers_size = page.instruction_headers.size %}
-<!--{{instruction_headers_size}}-->
+
 <!--loop through cooking instructions and headers-->
 <h2>Cooking Instructions:</h2>
 {%- for index in (0..instruction_headers_size) %}
-    <h3>{{page.insruction_headers[index]}}</h3>
+    <h3>{{page.instruction_headers[index]}}</h3>
 
     <ol>
     {%- for instruction in {{page.instructions[index]}} %}
@@ -48,16 +48,3 @@ layout: default
     {%- endfor %}
     </ol>
 {%- endfor %}
-
-
-
-<!--
-<h3>{{page.cooking_instructions_header}}</h3>
-<ol>
-{%- for cooking_instruction in page.cooking_instructions %}
-    <li>{{cooking_instruction}}<br><br></li>
-{%- endfor %}
-</ol>
--->
-
-
