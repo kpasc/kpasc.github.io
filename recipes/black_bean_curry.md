@@ -27,7 +27,7 @@ ingredients: [
         "2 cups Vegetable Stock (480ml) or Vegetable Broth",
         ".5 teaspoon Sea Salt",
         ".25 teaspoon Ground Black Pepper",
-        "1 cup Heavy Cream",
+        "1 can coconut milk",
         "1 Tablespoon Coconut Sugar",
         "1 cup Cilantro Chopped"
     ],
@@ -52,7 +52,7 @@ instructions: [
         "Add crushed tomatoes and vegetable stock and bring to a simmer. Then reduce the heat and let it simmer for 10 minutes.",
 
         "Add salt, pepper, heavy cream, coconut sugar and chopped cilantro and stir in.",
-        
+
         "Serve over basmati rice, topped with ground black pepper, fresh cilantro and lime wedges."
     ]
 ]
