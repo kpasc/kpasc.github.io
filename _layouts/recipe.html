@@ -43,7 +43,7 @@ layout: default
     <h3>{{page.insruction_headers[index]}}</h3>
 
     <ol>
-    {%- for instruction in page.instructions[index] %}
+    {%- for instruction in {{page.instructions[index]}} %}
         <li>{{instruction}}<br><br></li>
     {%- endfor %}
     </ol>
