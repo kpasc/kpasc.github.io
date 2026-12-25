@@ -5,8 +5,6 @@ permalink: /recipes
 layout: default
 ---
 
-[Back](/recipes) 
-
 {%- for recipe in site.data.my_recipes %}
 - [{{recipe.title}}]({{recipe.permalink}}) 
 {%- endfor %}
